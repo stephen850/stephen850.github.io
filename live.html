@@ -128,10 +128,11 @@ img{display:block;max-width:100%;}
 .artists-division{background:var(--bg);}
 .artists-hero{max-width:900px;}
 .artist-featured{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:48px;}
-.artist-card{position:relative;background:var(--bg3);overflow:hidden;cursor:pointer;}
+.artist-card{position:relative;background:linear-gradient(135deg,#161008 0%,#120D06 50%,#0D0A04 100%);overflow:hidden;cursor:pointer;}
 .artist-card-primary{aspect-ratio:3/4;}
 .artist-card-secondary{aspect-ratio:3/4;}
 .artist-card-img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);filter:grayscale(40%);}
+.artist-card-img[data-failed]{display:none;}
 .artist-card:hover .artist-card-img{transform:scale(1.04);filter:grayscale(10%);}
 .artist-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(13,10,9,0.95) 0%,transparent 55%);}
 .artist-card-info{position:absolute;bottom:0;left:0;right:0;padding:28px 24px;}
@@ -360,7 +361,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
   <h2 class="section-h2 reveal">BLOE LIVE <em style="color:var(--copper);font-style:normal;">ARTISTS</em></h2>
   <div class="artist-featured reveal">
     <div class="artist-card artist-card-primary">
-      <img class="artist-card-img" src="assets/images/artist_goldfish.jpg" alt="Goldfish" onerror="this.style.background='#1A1410';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_goldfish.jpg" alt="Goldfish" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name-large">GOLDFISH</div>
@@ -371,7 +372,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
     </div>
     <div style="display:flex;flex-direction:column;gap:2px;">
       <div class="artist-card artist-card-secondary" style="flex:1;">
-        <img class="artist-card-img" src="assets/images/artist_live_stage.jpg" alt="BLOE LIVE" onerror="this.style.background='#201810';this.style.height='100%'"/>
+        <img class="artist-card-img" src="assets/images/artist_live_stage.jpg" alt="BLOE LIVE" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
         <div class="artist-card-overlay" style="background:linear-gradient(to top,rgba(13,10,9,0.98) 0%,rgba(13,10,9,0.4) 100%);"></div>
         <div class="artist-card-info">
           <div class="artist-name">FULL ROSTER ACCESS</div>
