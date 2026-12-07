@@ -117,8 +117,9 @@ img{display:block;max-width:100%;}
 /* ── ARTISTS ── */
 .artists-division{background:var(--bg);}
 .artists-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:48px;}
-.artist-card{position:relative;aspect-ratio:3/4;background:var(--bg3);overflow:hidden;cursor:pointer;}
+.artist-card{position:relative;aspect-ratio:3/4;background:linear-gradient(135deg,#111826 0%,#0E1520 50%,#0A1018 100%);overflow:hidden;cursor:pointer;}
 .artist-card-img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);filter:grayscale(30%);}
+.artist-card-img[data-failed]{display:none;}
 .artist-card:hover .artist-card-img{transform:scale(1.04);}
 .artist-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(8,8,8,0.9) 0%,transparent 50%);}
 .artist-card-info{position:absolute;bottom:0;left:0;right:0;padding:28px 24px;}
@@ -340,7 +341,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
   <h2 class="section-h2 reveal">BLOE MAIN <em style="color:var(--electric);font-style:normal;">ARTISTS</em></h2>
   <div class="artists-grid">
     <div class="artist-card reveal">
-      <img class="artist-card-img" src="assets/images/artist_liu.jpg" alt="LIU" onerror="this.style.background='#1A1D24';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_liu.jpg" alt="LIU" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">LIU</div>
@@ -349,7 +350,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       <div class="artist-badge">DJ Mag #69</div>
     </div>
     <div class="artist-card reveal reveal-delay-1">
-      <img class="artist-card-img" src="assets/images/artist_bjones.jpg" alt="BJONES" onerror="this.style.background='#1A1D24';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_bjones.jpg" alt="BJONES" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">BJONES</div>
@@ -358,7 +359,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       <div class="artist-badge">DJ Mag #74</div>
     </div>
     <div class="artist-card reveal reveal-delay-2">
-      <img class="artist-card-img" src="assets/images/artist_jax.jpg" alt="Jax Jones" onerror="this.style.background='#1A1D24';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_jax.jpg" alt="Jax Jones" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">JAX JONES</div>
@@ -366,7 +367,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       </div>
     </div>
     <div class="artist-card reveal">
-      <img class="artist-card-img" src="assets/images/artist_catdealers.jpg" alt="Cat Dealers" onerror="this.style.background='#1A1D24';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_catdealers.jpg" alt="Cat Dealers" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">CAT DEALERS</div>
@@ -374,7 +375,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       </div>
     </div>
     <div class="artist-card reveal reveal-delay-1">
-      <img class="artist-card-img" src="assets/images/artist_sevek.jpg" alt="SEVEK" onerror="this.style.background='#1A1D24';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_sevek.jpg" alt="SEVEK" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">SEVEK</div>
@@ -382,7 +383,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       </div>
     </div>
     <div class="artist-card reveal reveal-delay-2">
-      <img class="artist-card-img" src="assets/images/artist_vinne.jpg" alt="VINNE" onerror="this.style.background='#1A1D24';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_vinne.jpg" alt="VINNE" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">VINNE</div>
