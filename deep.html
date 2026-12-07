@@ -127,8 +127,9 @@ img{display:block;max-width:100%;}
 /* ── ARTISTS ── */
 .artists-division{background:var(--bg);}
 .artists-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:48px;background:var(--subtle);}
-.artist-card{position:relative;aspect-ratio:3/4;background:var(--bg3);overflow:hidden;cursor:pointer;}
+.artist-card{position:relative;aspect-ratio:3/4;background:linear-gradient(135deg,#141412 0%,#111110 50%,#0D0D0B 100%);overflow:hidden;cursor:pointer;}
 .artist-card-img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);filter:grayscale(60%);}
+.artist-card-img[data-failed]{display:none;}
 .artist-card:hover .artist-card-img{transform:scale(1.04);filter:grayscale(20%);}
 .artist-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(12,12,10,0.95) 0%,transparent 55%);}
 .artist-card-info{position:absolute;bottom:0;left:0;right:0;padding:28px 24px;}
@@ -356,16 +357,15 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
   <h2 class="section-h2 reveal">BLOE DEEP <em style="color:var(--olive);font-style:normal;">ARTISTS</em></h2>
   <div class="artists-grid">
     <div class="artist-card reveal">
-      <img class="artist-card-img" src="assets/images/artist_dontblink.jpg" alt="Don't Blink" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_dontblink.jpg" alt="Don't Blink" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">DON'T BLINK</div>
         <div class="artist-genre">Techno / Industrial</div>
       </div>
-      <div class="artist-badge">1001TL #57</div>
     </div>
     <div class="artist-card reveal reveal-delay-1">
-      <img class="artist-card-img" src="assets/images/artist_goldfish.jpg" alt="Goldfish" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_goldfish.jpg" alt="Goldfish" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">GOLDFISH</div>
@@ -373,7 +373,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       </div>
     </div>
     <div class="artist-card reveal reveal-delay-2">
-      <img class="artist-card-img" src="assets/images/artist_ave.jpg" alt="AVE" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_ave.jpg" alt="AVE" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">AVE</div>
@@ -381,7 +381,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       </div>
     </div>
     <div class="artist-card reveal">
-      <img class="artist-card-img" src="assets/images/artist_giu.jpg" alt="GIU" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_giu.jpg" alt="GIU" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">GIU</div>
@@ -389,7 +389,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       </div>
     </div>
     <div class="artist-card reveal reveal-delay-1">
-      <img class="artist-card-img" src="assets/images/artist_etta.jpg" alt="ETTA" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_etta.jpg" alt="ETTA" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">ETTA</div>
@@ -397,7 +397,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
       </div>
     </div>
     <div class="artist-card reveal reveal-delay-2">
-      <img class="artist-card-img" src="assets/images/artist_waterman.jpg" alt="WATERMÄT" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <img class="artist-card-img" src="assets/images/artist_waterman.jpg" alt="WATERMÄT" onerror="this.setAttribute('data-failed','1');this.style.display='none'"/>
       <div class="artist-card-overlay"></div>
       <div class="artist-card-info">
         <div class="artist-name">WATERMÄT</div>
@@ -440,7 +440,7 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
           <label>Artist / Act *</label>
           <select name="artist" required>
             <option value="">Select an artist</option>
-            <option>DON'T BLINK (1001TL #57)</option>
+            <option>DON'T BLINK</option>
             <option>GOLDFISH</option>
             <option>AVE</option>
             <option>GIU</option>
