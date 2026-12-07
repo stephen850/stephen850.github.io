@@ -211,6 +211,12 @@ footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px
   .artists-grid{grid-template-columns:1fr;}
   .form-row{grid-template-columns:1fr;}
 }
+
+/* ── FIXES: nav CTA contrast + photo fallback ── */
+.nav-links a.nav-cta,.nav-cta{color:#0C0C0A!important;font-weight:500;}
+.nav-links a.nav-cta:hover{color:#0C0C0A!important;}
+.artist-card:has(.artist-card-img[data-failed]){background:radial-gradient(ellipse at 30% 20%,rgba(200,200,176,0.22) 0%,transparent 60%),repeating-linear-gradient(135deg,rgba(255,255,255,0.025) 0 1px,transparent 1px 14px),#0B0C0F!important;}
+.artist-card:has(.artist-card-img[data-failed])::before{content:"BLOE DEEP";position:absolute;top:24px;left:24px;font-family:"DM Mono",monospace;font-size:9px;letter-spacing:0.22em;color:rgba(200,200,176,0.6);z-index:1;}
 </style>
 </head>
 <body>
