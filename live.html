@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BLOE LIVE | International Touring & Events — Deepbloe Group</title>
+<meta name="description" content="BLOE LIVE is Deepbloe Group's touring and events division. International tours, arena shows, festival experiences and live productions."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://www.deepbloe.com/live"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://www.deepbloe.com/live"/>
+<meta property="og:title" content="BLOE LIVE | International Touring & Events"/>
+<meta property="og:description" content="International tours, arena shows and live event experiences. BLOE LIVE by Deepbloe Group."/>
+<meta property="og:site_name" content="Deepbloe"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon.png"/>
+<meta name="theme-color" content="#0D0A09"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+<link href="styles/main.css" rel="stylesheet"/>
+<style>
+:root{
+  --copper:#C8603A;
+  --copper-dim:rgba(200,96,58,0.1);
+  --copper-border:rgba(200,96,58,0.3);
+  --copper-light:#E07050;
+  --bg:#0D0A09;
+  --bg2:#131009;
+  --bg3:#1A1410;
+  --text:#EDE8E4;
+  --muted:#7A7268;
+  --subtle:#2E2820;
+  --electric:#29ABE2;
+  --olive:#C8C8B0;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+img{display:block;max-width:100%;}
+
+/* ── NAV ── */
+#mainNav{position:fixed;top:0;left:0;right:0;z-index:900;padding:20px 40px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(to bottom,rgba(13,10,9,0.95),transparent);transition:background 0.3s;}
+#mainNav.scrolled{background:rgba(13,10,9,0.97);border-bottom:1px solid rgba(255,255,255,0.04);}
+.nav-logo{font-family:"Bebas Neue";font-size:22px;letter-spacing:0.08em;color:#fff;}
+.nav-logo span{color:var(--copper);}
+.nav-logo-sub{font-family:"DM Mono";font-size:8px;letter-spacing:0.2em;color:var(--copper);display:block;line-height:1;margin-top:1px;}
+.nav-links{display:flex;align-items:center;gap:28px;}
+.nav-links a{font-family:"DM Sans";font-size:12px;letter-spacing:0.08em;color:var(--muted);transition:color 0.2s;text-transform:uppercase;}
+.nav-links a:hover{color:#fff;}
+.nav-links .active{color:var(--copper);}
+.nav-division-pill{font-family:"DM Mono";font-size:9px;letter-spacing:0.12em;padding:3px 10px;border-radius:2px;text-transform:uppercase;}
+.pill-main{background:rgba(41,171,226,0.15);color:#29ABE2;border:1px solid rgba(41,171,226,0.4);}
+.pill-deep{background:rgba(200,200,176,0.08);color:#C8C8B0;border:1px solid rgba(200,200,176,0.25);}
+.pill-live{background:var(--copper-dim);color:var(--copper-light);border:1px solid var(--copper-border);}
+.nav-cta{background:var(--copper);color:#0D0A09;font-family:"DM Mono";font-size:10px;letter-spacing:0.14em;padding:8px 18px;text-transform:uppercase;transition:opacity 0.2s;}
+.nav-cta:hover{opacity:0.85;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;}
+.hamburger span{width:22px;height:1px;background:#fff;display:block;}
+
+/* ── MOBILE MENU ── */
+#mobileMenu{display:none;position:fixed;inset:0;background:var(--bg);z-index:1000;flex-direction:column;padding:30px 24px 40px;overflow-y:auto;}
+#mobileMenu.open{display:flex;}
+.mm-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px;}
+.mm-links{display:flex;flex-direction:column;gap:28px;flex:1;}
+.mm-links a{font-family:"Bebas Neue";font-size:36px;letter-spacing:0.04em;color:#fff;line-height:1;}
+.mm-division-links{display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--subtle);padding-top:28px;margin-top:16px;}
+.mm-division-links a{font-family:"DM Mono";font-size:11px;letter-spacing:0.14em;}
+.mm-close{font-family:"DM Mono";font-size:10px;letter-spacing:0.14em;color:var(--muted);cursor:pointer;text-transform:uppercase;}
+
+/* ── HERO ── */
+.division-hero{position:relative;min-height:100vh;background:var(--bg);display:flex;flex-direction:column;justify-content:flex-end;padding:0 40px 80px;overflow:hidden;}
+.division-hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,rgba(200,96,58,0.06) 0%,transparent 50%,rgba(13,10,9,0.95) 100%);pointer-events:none;}
+.division-hero-texture{position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(200,96,58,0.015) 1px,transparent 0);background-size:40px 40px;pointer-events:none;}
+.division-eyebrow{font-family:"DM Mono";font-size:10px;letter-spacing:0.2em;color:var(--copper);text-transform:uppercase;margin-bottom:24px;display:flex;align-items:center;gap:12px;}
+.division-eyebrow::before{content:"";display:block;width:32px;height:1px;background:var(--copper);}
+.division-hero h1{font-family:"Bebas Neue";font-size:clamp(72px,11vw,160px);line-height:0.88;color:#fff;margin-bottom:32px;max-width:900px;letter-spacing:0.01em;}
+.division-hero h1 em{color:var(--copper);font-style:normal;}
+.division-hero-desc{font-size:16px;color:var(--muted);max-width:520px;line-height:1.75;margin-bottom:48px;}
+.hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+.btn-primary{background:var(--copper);color:var(--bg);font-family:"DM Mono";font-size:11px;letter-spacing:0.14em;padding:14px 32px;text-transform:uppercase;cursor:pointer;transition:opacity 0.2s;border:none;display:inline-block;}
+.btn-primary:hover{opacity:0.85;}
+.btn-ghost{border:1px solid rgba(255,255,255,0.15);color:#fff;font-family:"DM Mono";font-size:11px;letter-spacing:0.14em;padding:14px 32px;text-transform:uppercase;transition:border-color 0.2s,color 0.2s;}
+.btn-ghost:hover{border-color:var(--copper);color:var(--copper);}
+.hero-scroll{position:absolute;bottom:40px;right:40px;font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase;writing-mode:vertical-rl;display:flex;align-items:center;gap:12px;}
+.hero-scroll::before{content:"";display:block;width:1px;height:48px;background:var(--subtle);}
+
+/* ── DIVISION STATS ── */
+.division-stats{background:var(--bg2);border-top:1px solid var(--subtle);border-bottom:1px solid var(--subtle);}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid var(--subtle);}
+.stat-item{padding:40px 32px;border-right:1px solid var(--subtle);}
+.stat-num{font-family:"Bebas Neue";font-size:56px;color:var(--copper);line-height:1;}
+.stat-label{font-family:"DM Mono";font-size:10px;letter-spacing:0.14em;color:var(--muted);text-transform:uppercase;margin-top:6px;}
+
+/* ── SECTION BASE ── */
+.section{padding:120px 40px;}
+.section-label{font-family:"DM Mono";font-size:10px;letter-spacing:0.2em;color:var(--copper);text-transform:uppercase;margin-bottom:24px;display:flex;align-items:center;gap:12px;}
+.section-label::after{content:"";flex:1;height:1px;background:var(--subtle);}
+.section-h2{font-family:"Bebas Neue";font-size:clamp(48px,6vw,88px);line-height:0.9;color:#fff;margin-bottom:32px;}
+.section-body{font-size:15px;color:var(--muted);line-height:1.75;max-width:600px;}
+
+/* ── MANIFESTO ── */
+.manifesto{background:var(--bg3);padding:80px 40px;}
+.manifesto-inner{max-width:800px;margin:0 auto;}
+.manifesto-quote{font-family:"Bebas Neue";font-size:clamp(32px,4vw,56px);line-height:1.1;color:#fff;margin-bottom:32px;}
+.manifesto-quote em{color:var(--copper);font-style:normal;}
+.manifesto-body{font-size:15px;color:var(--muted);line-height:1.8;}
+
+/* ── ABOUT ── */
+.about-division{background:var(--bg);}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.about-visual{position:relative;aspect-ratio:4/5;background:var(--bg3);overflow:hidden;border:1px solid var(--subtle);}
+.about-visual-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(200,96,58,0.08),transparent);pointer-events:none;}
+.about-visual-label{position:absolute;bottom:24px;left:24px;font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--copper);text-transform:uppercase;}
+.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;}
+.about-tag{font-family:"DM Mono";font-size:9px;letter-spacing:0.14em;padding:5px 12px;border:1px solid var(--copper-border);color:var(--copper);text-transform:uppercase;}
+
+/* ── SERVICES ── */
+.services-division{background:var(--bg2);}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:48px;background:var(--subtle);}
+.service-item{background:var(--bg3);padding:40px;transition:background 0.3s;}
+.service-item:hover{background:#201810;}
+.service-num{font-family:"DM Mono";font-size:10px;letter-spacing:0.14em;color:var(--copper);margin-bottom:20px;}
+.service-title{font-family:"Bebas Neue";font-size:28px;color:#fff;margin-bottom:12px;letter-spacing:0.03em;}
+.service-desc{font-size:13px;color:var(--muted);line-height:1.7;}
+
+/* ── ARTISTS ── */
+.artists-division{background:var(--bg);}
+.artists-hero{max-width:900px;}
+.artist-featured{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:48px;}
+.artist-card{position:relative;background:var(--bg3);overflow:hidden;cursor:pointer;}
+.artist-card-primary{aspect-ratio:3/4;}
+.artist-card-secondary{aspect-ratio:3/4;}
+.artist-card-img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);filter:grayscale(40%);}
+.artist-card:hover .artist-card-img{transform:scale(1.04);filter:grayscale(10%);}
+.artist-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(13,10,9,0.95) 0%,transparent 55%);}
+.artist-card-info{position:absolute;bottom:0;left:0;right:0;padding:28px 24px;}
+.artist-name{font-family:"Bebas Neue";font-size:28px;letter-spacing:0.04em;color:#fff;}
+.artist-name-large{font-family:"Bebas Neue";font-size:48px;letter-spacing:0.04em;color:#fff;}
+.artist-genre{font-family:"DM Mono";font-size:9px;letter-spacing:0.14em;color:var(--muted);text-transform:uppercase;margin-top:4px;}
+.artist-badge{position:absolute;top:16px;right:16px;background:var(--copper);color:#0D0A09;font-family:"DM Mono";font-size:8px;letter-spacing:0.14em;padding:4px 8px;text-transform:uppercase;}
+.artist-desc{font-size:13px;color:var(--muted);line-height:1.75;margin-top:12px;}
+.artists-cta{margin-top:40px;text-align:center;}
+
+/* ── BOOKING ── */
+.booking-division{background:var(--bg2);}
+.booking-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
+.booking-form-wrap{background:var(--bg3);padding:48px;border:1px solid var(--subtle);}
+.form-group{margin-bottom:20px;}
+.form-group label{display:block;font-family:"DM Mono";font-size:9px;letter-spacing:0.16em;color:var(--muted);text-transform:uppercase;margin-bottom:8px;}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:transparent;border:none;border-bottom:1px solid var(--subtle);padding:10px 0;color:#fff;font-family:"DM Sans";font-size:14px;font-weight:300;outline:none;transition:border-color 0.2s;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--copper);}
+.form-group select{cursor:pointer;-webkit-appearance:none;}
+.form-group textarea{resize:vertical;min-height:100px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.booking-contact-item{display:flex;gap:16px;margin-bottom:20px;align-items:flex-start;}
+.booking-contact-label{font-family:"DM Mono";font-size:9px;letter-spacing:0.14em;color:var(--copper);text-transform:uppercase;min-width:80px;padding-top:2px;}
+.booking-contact-value{font-size:14px;color:var(--muted);}
+
+/* ── GROUP STRIP ── */
+.group-strip{background:#0A0806;border-top:1px solid var(--subtle);padding:48px 40px;}
+.group-strip-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;}
+.group-strip-label{font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase;}
+
+/* ── FOOTER ── */
+footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px 32px;}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid var(--subtle);}
+.footer-brand-name{font-family:"Bebas Neue";font-size:28px;letter-spacing:0.08em;color:#fff;margin-bottom:4px;}
+.footer-brand-name span{color:var(--copper);}
+.footer-brand-division{font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--copper);text-transform:uppercase;margin-bottom:16px;}
+.footer-brand-desc{font-size:12px;color:var(--muted);line-height:1.7;max-width:260px;}
+.footer-col h4{font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase;margin-bottom:20px;}
+.footer-col ul{list-style:none;}
+.footer-col ul li{margin-bottom:10px;}
+.footer-col ul li a{font-size:13px;color:var(--muted);transition:color 0.2s;}
+.footer-col ul li a:hover{color:#fff;}
+.footer-bottom{padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.footer-legal{font-size:11px;color:#555;}
+.footer-links{display:flex;gap:20px;}
+.footer-links a{font-size:11px;color:#555;transition:color 0.2s;}
+.footer-links a:hover{color:var(--muted);}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.8s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94);}
+.reveal.visible{opacity:1;transform:none;}
+.reveal-delay-1{transition-delay:0.12s;}
+.reveal-delay-2{transition-delay:0.24s;}
+.reveal-delay-3{transition-delay:0.36s;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .about-inner,.booking-inner{grid-template-columns:1fr;}
+  .about-visual{aspect-ratio:16/9;}
+  .stats-inner{grid-template-columns:1fr 1fr;}
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .artist-featured{grid-template-columns:1fr;}
+}
+@media(max-width:768px){
+  #mainNav{padding:16px 20px;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+  .division-hero{padding:0 20px 60px;}
+  .section{padding:80px 20px;}
+  .manifesto{padding:60px 20px;}
+  .stats-inner{grid-template-columns:1fr 1fr;}
+  .services-grid{grid-template-columns:1fr;}
+  .footer-top{grid-template-columns:1fr;}
+  .group-strip{padding:32px 20px;}
+  .hero-scroll{display:none;}
+  .booking-form-wrap{padding:28px 20px;}
+  footer{padding:48px 20px 24px;}
+}
+@media(max-width:480px){
+  .form-row{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="/" class="nav-logo">DEEPBLOE<span>.</span><span class="nav-logo-sub">BLOE LIVE</span></a>
+  <div class="nav-links">
+    <a href="/main" class="nav-division-pill pill-main">BLOE MAIN</a>
+    <a href="/deep" class="nav-division-pill pill-deep">BLOE DEEP</a>
+    <a href="/live" class="nav-division-pill pill-live active">BLOE LIVE</a>
+    <a href="/#artists">Artists</a>
+    <a href="/#showcases">Showcases</a>
+    <a href="/#about">About</a>
+    <a href="https://privateaccess.deepbloe.com" target="_blank">Private Access</a>
+    <a href="#booking" class="nav-cta">Plan an Event</a>
+  </div>
+  <button class="hamburger" onclick="openMobileMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu">
+  <div class="mm-top">
+    <span style="font-family:'Bebas Neue';font-size:22px;letter-spacing:0.08em;">DEEPBLOE</span>
+    <span class="mm-close" onclick="closeMobileMenu()">✕ Close</span>
+  </div>
+  <div class="mm-links">
+    <a href="/#artists" onclick="closeMobileMenu()">Artists</a>
+    <a href="/#showcases" onclick="closeMobileMenu()">Showcases</a>
+    <a href="/#about" onclick="closeMobileMenu()">About</a>
+    <a href="https://privateaccess.deepbloe.com" target="_blank">Private Access</a>
+    <a href="#booking" onclick="closeMobileMenu()" style="color:var(--copper);">Plan an Event</a>
+  </div>
+  <div class="mm-division-links">
+    <a href="/main" style="color:#29ABE2;">↗ BLOE MAIN</a>
+    <a href="/deep" style="color:#C8C8B0;">↗ BLOE DEEP</a>
+    <a href="/live" style="color:var(--copper-light);">↗ BLOE LIVE</a>
+    <a href="/" style="color:var(--muted);">← Deepbloe Group</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="division-hero">
+  <div class="division-hero-bg"></div>
+  <div class="division-hero-texture"></div>
+  <div class="division-eyebrow">Division 03 — Bloe Live</div>
+  <h1>TOURING.<br/><em>GLOBAL.</em><br/>LIVE.</h1>
+  <p class="division-hero-desc">International touring, arena productions and live event experiences — delivered end to end. Connecting world-class talent with audiences across every continent.</p>
+  <div class="hero-actions">
+    <a href="#booking" class="btn-primary">Plan an Event</a>
+    <a href="#artists" class="btn-ghost">Our Artists</a>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- STATS -->
+<div class="division-stats">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="80" data-suffix="+">0</div>
+      <div class="stat-label">Live events per year</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-num" data-target="40" data-suffix="+">0</div>
+      <div class="stat-label">Countries toured</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-num" data-target="5" data-suffix="">0</div>
+      <div class="stat-label">Continents active</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <div class="stat-num" data-target="6" data-suffix="">0</div>
+      <div class="stat-label">Years delivering live</div>
+    </div>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<div class="manifesto">
+  <div class="manifesto-inner">
+    <div class="manifesto-quote reveal">"The show is not the destination. <em>It is the reason.</em>"</div>
+    <p class="manifesto-body reveal reveal-delay-1">BLOE LIVE exists because great music deserves a great stage. We handle the complexity — logistics, production, promoter relationships, routing — so artists can focus on what they do best: performing. From intimate club tours to arena productions, we build experiences that people remember long after the lights go down.</p>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about-division section" id="about">
+  <div class="about-inner">
+    <div class="reveal">
+      <div class="about-visual">
+        <div class="about-visual-overlay"></div>
+        <div class="about-visual-label">Division 03 — Touring & Live Events</div>
+      </div>
+    </div>
+    <div>
+      <div class="section-label reveal">About BLOE LIVE</div>
+      <h2 class="section-h2 reveal">THE LIVE <em style="color:var(--copper);font-style:normal;">DIVISION</em></h2>
+      <p class="section-body reveal reveal-delay-1">BLOE LIVE is Deepbloe Group's touring and events arm — the operational engine that takes talent from rehearsal to stage, across the world. We manage international tours, festival appearances, arena productions and bespoke event concepts from first contact to final settlement.</p>
+      <p class="section-body reveal reveal-delay-2" style="margin-top:20px;">Our network spans promoters, production houses, festival organisers and venue partners on every continent. We work across all three Deepbloe divisions, giving live events access to the full group roster — from mainstage EDM to underground house and techno.</p>
+      <div class="about-tags reveal reveal-delay-3">
+        <span class="about-tag">International Touring</span>
+        <span class="about-tag">Arena Productions</span>
+        <span class="about-tag">Festival Appearances</span>
+        <span class="about-tag">Event Concepts</span>
+        <span class="about-tag">Tour Logistics</span>
+        <span class="about-tag">Production Management</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-division section" id="services">
+  <div class="section-label reveal">What We Offer</div>
+  <h2 class="section-h2 reveal">DIVISION <em style="color:var(--copper);font-style:normal;">SERVICES</em></h2>
+  <div class="services-grid">
+    <div class="service-item reveal">
+      <div class="service-num">01</div>
+      <div class="service-title">International Touring</div>
+      <div class="service-desc">End-to-end management of international tours: routing, scheduling, venue contracts, promoter relationships, technical riders and settlement. From 10-date tours to 100-date world runs.</div>
+    </div>
+    <div class="service-item reveal reveal-delay-1">
+      <div class="service-num">02</div>
+      <div class="service-title">Arena & Stadium Shows</div>
+      <div class="service-desc">Large-format productions for arena and stadium environments. Production management, staging, lighting, AV and full-scale show logistics for capacities from 5,000 to 50,000+.</div>
+    </div>
+    <div class="service-item reveal reveal-delay-2">
+      <div class="service-num">03</div>
+      <div class="service-title">Festival Partnerships</div>
+      <div class="service-desc">Strategic placement of Deepbloe artists at the world's leading festivals. Headline, mainstage and curated stage programming across the full group roster.</div>
+    </div>
+    <div class="service-item reveal reveal-delay-3">
+      <div class="service-num">04</div>
+      <div class="service-title">Bespoke Event Concepts</div>
+      <div class="service-desc">Custom event design for brands, promoters and institutions. From concept to execution: format development, artist curation, production and delivery.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTISTS -->
+<section class="artists-division section" id="artists">
+  <div class="section-label reveal">The Roster</div>
+  <h2 class="section-h2 reveal">BLOE LIVE <em style="color:var(--copper);font-style:normal;">ARTISTS</em></h2>
+  <div class="artist-featured reveal">
+    <div class="artist-card artist-card-primary">
+      <img class="artist-card-img" src="assets/images/artist_goldfish.jpg" alt="Goldfish" onerror="this.style.background='#1A1410';this.style.height='100%'"/>
+      <div class="artist-card-overlay"></div>
+      <div class="artist-card-info">
+        <div class="artist-name-large">GOLDFISH</div>
+        <div class="artist-genre">Electronic / Live Act / Touring</div>
+        <div class="artist-desc">Globally touring live electronic act known for their genre-defying live shows and high-energy international performances across arenas, festivals and world-class venues.</div>
+      </div>
+      <div class="artist-badge">FEATURED ACT</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:2px;">
+      <div class="artist-card artist-card-secondary" style="flex:1;">
+        <img class="artist-card-img" src="assets/images/artist_live_stage.jpg" alt="BLOE LIVE" onerror="this.style.background='#201810';this.style.height='100%'"/>
+        <div class="artist-card-overlay" style="background:linear-gradient(to top,rgba(13,10,9,0.98) 0%,rgba(13,10,9,0.4) 100%);"></div>
+        <div class="artist-card-info">
+          <div class="artist-name">FULL ROSTER ACCESS</div>
+          <div class="artist-genre">All Deepbloe Divisions</div>
+        </div>
+      </div>
+      <div style="background:var(--bg3);padding:32px;border:1px solid var(--subtle);">
+        <div style="font-family:'DM Mono';font-size:9px;letter-spacing:0.2em;color:var(--copper);text-transform:uppercase;margin-bottom:16px;">Cross-Division Talent</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.75;">Through BLOE LIVE, promoters and event organisers gain access to the full Deepbloe group roster — commercial EDM artists from BLOE MAIN, underground selectors from BLOE DEEP, and touring specialists — all under one relationship.</p>
+        <a href="/#artists" style="display:inline-block;margin-top:20px;font-family:'DM Mono';font-size:10px;letter-spacing:0.14em;color:var(--copper);text-transform:uppercase;">View Full Group Roster →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-division section" id="booking">
+  <div class="booking-inner">
+    <div>
+      <div class="section-label reveal">Make an Enquiry</div>
+      <h2 class="section-h2 reveal">PLAN A<br/><em style="color:var(--copper);font-style:normal;">BLOE LIVE</em><br/>EVENT</h2>
+      <p class="section-body reveal reveal-delay-1">Planning a tour, an arena show or a festival? Tell us about the project and we'll put together the right proposal — artist, production support and full logistics.</p>
+      <div style="margin-top:40px;" class="reveal reveal-delay-2">
+        <div class="booking-contact-item">
+          <div class="booking-contact-label">Email</div>
+          <div class="booking-contact-value">booking@deepbloe.com</div>
+        </div>
+        <div class="booking-contact-item">
+          <div class="booking-contact-label">Response</div>
+          <div class="booking-contact-value">Within 48 hours</div>
+        </div>
+        <div class="booking-contact-item">
+          <div class="booking-contact-label">Division</div>
+          <div class="booking-contact-value" style="color:var(--copper);">BLOE LIVE — Touring & Events</div>
+        </div>
+      </div>
+    </div>
+    <div class="booking-form-wrap reveal">
+      <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
+        <input type="hidden" name="access_key" value="cb3fcb04-20e3-423c-8ee7-d6019ab20c29"/>
+        <input type="hidden" name="division" value="BLOE LIVE"/>
+        <div class="form-group">
+          <label>Event Type *</label>
+          <select name="event_type" required>
+            <option value="">Select event type</option>
+            <option>International Tour</option>
+            <option>Arena / Stadium Show</option>
+            <option>Festival Appearance</option>
+            <option>Bespoke Event Concept</option>
+            <option>Club / Venue Tour</option>
+            <option>Brand Event / Activation</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Artist / Act</label>
+          <select name="artist">
+            <option value="">Select or suggest</option>
+            <option>GOLDFISH</option>
+            <option>Open to suggestion from full roster</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" name="name" required placeholder="Full name"/>
+          </div>
+          <div class="form-group">
+            <label>Company</label>
+            <input type="text" name="company" placeholder="Promoter / Festival / Brand"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" name="email" required placeholder="your@email.com"/>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Planned Date(s)</label>
+            <input type="text" name="event_date" placeholder="e.g. Summer 2025"/>
+          </div>
+          <div class="form-group">
+            <label>Territory / Region</label>
+            <input type="text" name="country" placeholder="Country / Region / Global"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Venue / Platform</label>
+          <input type="text" name="venue" placeholder="Arena, festival, tour circuit..."/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea name="message" placeholder="Tell us about the event concept, expected scale, audience and what you're looking to achieve..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Send Enquiry →</button>
+        <p id="booking-msg" style="display:none;margin-top:12px;font-family:'DM Mono';font-size:10px;letter-spacing:0.14em;color:var(--copper);"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- GROUP STRIP -->
+<div class="group-strip">
+  <div class="group-strip-inner">
+    <div>
+      <div class="group-strip-label" style="margin-bottom:6px;">Part of</div>
+      <div style="font-family:'Bebas Neue';font-size:22px;color:#fff;letter-spacing:0.08em;">DEEPBLOE GROUP</div>
+    </div>
+    <div style="display:flex;gap:12px;">
+      <a href="/main" class="nav-division-pill pill-main">BLOE MAIN</a>
+      <a href="/deep" class="nav-division-pill pill-deep">BLOE DEEP</a>
+      <a href="/live" class="nav-division-pill pill-live">BLOE LIVE</a>
+    </div>
+    <a href="/" class="btn-ghost" style="font-size:10px;padding:10px 20px;">Back to Group →</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">DEEPBLOE<span>.</span></div>
+      <div class="footer-brand-division">BLOE LIVE — Division 03</div>
+      <p class="footer-brand-desc">International Touring & Live Events. End-to-end production and global artist routing for the world's stages.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Divisions</h4>
+      <ul>
+        <li><a href="/main">BLOE MAIN</a></li>
+        <li><a href="/deep">BLOE DEEP</a></li>
+        <li><a href="/live" style="color:var(--copper);">BLOE LIVE</a></li>
+        <li><a href="/">Deepbloe Group</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#artists">Artists</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#booking">Events</a></li>
+        <li><a href="/#showcases">Showcases</a></li>
+        <li><a href="https://privateaccess.deepbloe.com" target="_blank">Private Access</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:booking@deepbloe.com">booking@deepbloe.com</a></li>
+        <li><a href="mailto:info@deepbloe.com">info@deepbloe.com</a></li>
+        <li style="margin-top:12px;font-size:12px;color:#555;">Ambachtshof 88<br/>2632 BB Nootdorp<br/>Netherlands</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-legal">© 2024 Deepbloe Agency B.V. · KvK 86099477 · VAT NL863860734B01</div>
+    <div class="footer-links">
+      <a href="/#privacy">Privacy</a>
+      <a href="/#terms">Terms</a>
+      <a href="https://www.instagram.com/deepbloe/" target="_blank">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',function(){
+  document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>60);
+});
+function openMobileMenu(){document.getElementById('mobileMenu').classList.add('open');document.body.style.overflow='hidden';}
+function closeMobileMenu(){document.getElementById('mobileMenu').classList.remove('open');document.body.style.overflow='';}
+var revealEls=document.querySelectorAll('.reveal');
+var revealObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});
+},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+revealEls.forEach(function(el){revealObs.observe(el);});
+function animateCounter(el){
+  var target=parseInt(el.getAttribute('data-target'),10);
+  var suffix=el.getAttribute('data-suffix')||'';
+  var duration=1600;
+  var start=performance.now();
+  function step(now){
+    var progress=Math.min((now-start)/duration,1);
+    var ease=1-Math.pow(1-progress,3);
+    el.textContent=Math.floor(ease*target)+suffix;
+    if(progress<1)requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+var statObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){if(e.isIntersecting){animateCounter(e.target);statObs.unobserve(e.target);}});
+},{threshold:0.5});
+document.querySelectorAll('[data-target]').forEach(function(el){statObs.observe(el);});
+function handleBookingSubmit(e){
+  e.preventDefault();
+  var form=e.target;
+  var msg=document.getElementById('booking-msg');
+  fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(form)})
+    .then(function(r){return r.json();})
+    .then(function(res){
+      msg.style.display='block';
+      if(res.success){msg.style.color='var(--copper)';msg.textContent='Enquiry sent — we\'ll be in touch within 48 hours.';form.reset();}
+      else{msg.style.color='#E07050';msg.textContent='Something went wrong. Please email booking@deepbloe.com directly.';}
+    })
+    .catch(function(){msg.style.display='block';msg.style.color='#E07050';msg.textContent='Something went wrong. Please email booking@deepbloe.com directly.';});
+}
+</script>
+</body>
+</html>

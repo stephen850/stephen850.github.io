@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BLOE DEEP | House, Techno & Underground Culture — Deepbloe Group</title>
+<meta name="description" content="BLOE DEEP is Deepbloe Group's underground division for House, Techno and electronic music culture. Sophisticated, credible, independent."/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://www.deepbloe.com/deep"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://www.deepbloe.com/deep"/>
+<meta property="og:title" content="BLOE DEEP | House, Techno & Underground Culture"/>
+<meta property="og:description" content="House, Techno and Underground Culture. Credible. Independent. BLOE DEEP by Deepbloe Group."/>
+<meta property="og:site_name" content="Deepbloe"/>
+<link rel="icon" type="image/png" href="/assets/images/favicon.png"/>
+<meta name="theme-color" content="#0C0C0A"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+<link href="styles/main.css" rel="stylesheet"/>
+<style>
+:root{
+  --olive:#C8C8B0;
+  --olive-dim:rgba(200,200,176,0.08);
+  --olive-border:rgba(200,200,176,0.25);
+  --silver:#A0A090;
+  --bg:#0C0C0A;
+  --bg2:#111110;
+  --bg3:#181817;
+  --text:#E8E8E0;
+  --muted:#7A7A70;
+  --subtle:#2E2E2A;
+  --electric:#29ABE2;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;line-height:1.6;overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+img{display:block;max-width:100%;}
+
+/* ── NAV ── */
+#mainNav{position:fixed;top:0;left:0;right:0;z-index:900;padding:20px 40px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(to bottom,rgba(12,12,10,0.95),transparent);transition:background 0.3s;}
+#mainNav.scrolled{background:rgba(12,12,10,0.97);border-bottom:1px solid rgba(255,255,255,0.04);}
+.nav-logo{font-family:"Bebas Neue";font-size:22px;letter-spacing:0.08em;color:#fff;}
+.nav-logo span{color:var(--olive);}
+.nav-logo-sub{font-family:"DM Mono";font-size:8px;letter-spacing:0.2em;color:var(--olive);display:block;line-height:1;margin-top:1px;}
+.nav-links{display:flex;align-items:center;gap:28px;}
+.nav-links a{font-family:"DM Sans";font-size:12px;letter-spacing:0.08em;color:var(--muted);transition:color 0.2s;text-transform:uppercase;}
+.nav-links a:hover{color:#fff;}
+.nav-links .active{color:var(--olive);}
+.nav-division-pill{font-family:"DM Mono";font-size:9px;letter-spacing:0.12em;padding:3px 10px;border-radius:2px;text-transform:uppercase;}
+.pill-main{background:rgba(41,171,226,0.15);color:#29ABE2;border:1px solid rgba(41,171,226,0.4);}
+.pill-deep{background:var(--olive-dim);color:var(--olive);border:1px solid var(--olive-border);}
+.pill-live{background:rgba(180,70,40,0.12);color:#E07050;border:1px solid rgba(180,70,40,0.3);}
+.nav-cta{background:var(--olive);color:#0C0C0A;font-family:"DM Mono";font-size:10px;letter-spacing:0.14em;padding:8px 18px;text-transform:uppercase;transition:opacity 0.2s;}
+.nav-cta:hover{opacity:0.85;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;}
+.hamburger span{width:22px;height:1px;background:#fff;display:block;}
+
+/* ── MOBILE MENU ── */
+#mobileMenu{display:none;position:fixed;inset:0;background:var(--bg);z-index:1000;flex-direction:column;padding:30px 24px 40px;overflow-y:auto;}
+#mobileMenu.open{display:flex;}
+.mm-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px;}
+.mm-links{display:flex;flex-direction:column;gap:28px;flex:1;}
+.mm-links a{font-family:"Bebas Neue";font-size:36px;letter-spacing:0.04em;color:#fff;line-height:1;}
+.mm-division-links{display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--subtle);padding-top:28px;margin-top:16px;}
+.mm-division-links a{font-family:"DM Mono";font-size:11px;letter-spacing:0.14em;}
+.mm-close{font-family:"DM Mono";font-size:10px;letter-spacing:0.14em;color:var(--muted);cursor:pointer;text-transform:uppercase;}
+
+/* ── HERO ── */
+.division-hero{position:relative;min-height:100vh;background:var(--bg);display:flex;flex-direction:column;justify-content:flex-end;padding:0 40px 80px;overflow:hidden;}
+.division-hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,rgba(200,200,176,0.04) 0%,transparent 50%,rgba(12,12,10,0.95) 100%);pointer-events:none;}
+/* Subtle noise texture via repeating radial gradient */
+.division-hero-texture{position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(200,200,176,0.015) 1px,transparent 0);background-size:40px 40px;pointer-events:none;}
+.division-eyebrow{font-family:"DM Mono";font-size:10px;letter-spacing:0.2em;color:var(--olive);text-transform:uppercase;margin-bottom:24px;display:flex;align-items:center;gap:12px;}
+.division-eyebrow::before{content:"";display:block;width:32px;height:1px;background:var(--olive);}
+.division-hero h1{font-family:"Bebas Neue";font-size:clamp(72px,11vw,160px);line-height:0.88;color:#fff;margin-bottom:32px;max-width:900px;letter-spacing:0.01em;}
+.division-hero h1 em{color:var(--olive);font-style:normal;}
+.division-hero-desc{font-size:16px;color:var(--muted);max-width:520px;line-height:1.75;margin-bottom:48px;}
+.hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+.btn-primary{background:var(--olive);color:var(--bg);font-family:"DM Mono";font-size:11px;letter-spacing:0.14em;padding:14px 32px;text-transform:uppercase;cursor:pointer;transition:opacity 0.2s;border:none;display:inline-block;}
+.btn-primary:hover{opacity:0.85;}
+.btn-ghost{border:1px solid rgba(255,255,255,0.15);color:#fff;font-family:"DM Mono";font-size:11px;letter-spacing:0.14em;padding:14px 32px;text-transform:uppercase;transition:border-color 0.2s,color 0.2s;}
+.btn-ghost:hover{border-color:var(--olive);color:var(--olive);}
+.hero-scroll{position:absolute;bottom:40px;right:40px;font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase;writing-mode:vertical-rl;display:flex;align-items:center;gap:12px;}
+.hero-scroll::before{content:"";display:block;width:1px;height:48px;background:var(--subtle);}
+
+/* ── DIVISION STATS ── */
+.division-stats{background:var(--bg2);border-top:1px solid var(--subtle);border-bottom:1px solid var(--subtle);}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid var(--subtle);}
+.stat-item{padding:40px 32px;border-right:1px solid var(--subtle);}
+.stat-num{font-family:"Bebas Neue";font-size:56px;color:var(--olive);line-height:1;}
+.stat-label{font-family:"DM Mono";font-size:10px;letter-spacing:0.14em;color:var(--muted);text-transform:uppercase;margin-top:6px;}
+
+/* ── SECTION BASE ── */
+.section{padding:120px 40px;}
+.section-label{font-family:"DM Mono";font-size:10px;letter-spacing:0.2em;color:var(--olive);text-transform:uppercase;margin-bottom:24px;display:flex;align-items:center;gap:12px;}
+.section-label::after{content:"";flex:1;height:1px;background:var(--subtle);}
+.section-h2{font-family:"Bebas Neue";font-size:clamp(48px,6vw,88px);line-height:0.9;color:#fff;margin-bottom:32px;}
+.section-body{font-size:15px;color:var(--muted);line-height:1.75;max-width:600px;}
+
+/* ── MANIFESTO ── */
+.manifesto{background:var(--bg3);padding:80px 40px;}
+.manifesto-inner{max-width:800px;margin:0 auto;}
+.manifesto-quote{font-family:"Bebas Neue";font-size:clamp(32px,4vw,56px);line-height:1.1;color:#fff;margin-bottom:32px;}
+.manifesto-quote em{color:var(--olive);font-style:normal;}
+.manifesto-body{font-size:15px;color:var(--muted);line-height:1.8;}
+
+/* ── ABOUT ── */
+.about-division{background:var(--bg);}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.about-visual{position:relative;aspect-ratio:4/5;background:var(--bg3);overflow:hidden;border:1px solid var(--subtle);}
+.about-visual-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(200,200,176,0.06),transparent);pointer-events:none;}
+.about-visual-label{position:absolute;bottom:24px;left:24px;font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--olive);text-transform:uppercase;}
+.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;}
+.about-tag{font-family:"DM Mono";font-size:9px;letter-spacing:0.14em;padding:5px 12px;border:1px solid var(--olive-border);color:var(--olive);text-transform:uppercase;}
+
+/* ── SERVICES ── */
+.services-division{background:var(--bg2);}
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:48px;background:var(--subtle);}
+.service-item{background:var(--bg3);padding:40px;transition:background 0.3s;}
+.service-item:hover{background:#1E1E1C;}
+.service-num{font-family:"DM Mono";font-size:10px;letter-spacing:0.14em;color:var(--olive);margin-bottom:20px;}
+.service-title{font-family:"Bebas Neue";font-size:28px;color:#fff;margin-bottom:12px;letter-spacing:0.03em;}
+.service-desc{font-size:13px;color:var(--muted);line-height:1.7;}
+
+/* ── ARTISTS ── */
+.artists-division{background:var(--bg);}
+.artists-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:48px;background:var(--subtle);}
+.artist-card{position:relative;aspect-ratio:3/4;background:var(--bg3);overflow:hidden;cursor:pointer;}
+.artist-card-img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s cubic-bezier(0.25,0.46,0.45,0.94);filter:grayscale(60%);}
+.artist-card:hover .artist-card-img{transform:scale(1.04);filter:grayscale(20%);}
+.artist-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(12,12,10,0.95) 0%,transparent 55%);}
+.artist-card-info{position:absolute;bottom:0;left:0;right:0;padding:28px 24px;}
+.artist-name{font-family:"Bebas Neue";font-size:28px;letter-spacing:0.04em;color:#fff;}
+.artist-genre{font-family:"DM Mono";font-size:9px;letter-spacing:0.14em;color:var(--muted);text-transform:uppercase;margin-top:4px;}
+.artist-badge{position:absolute;top:16px;right:16px;background:var(--olive);color:#0C0C0A;font-family:"DM Mono";font-size:8px;letter-spacing:0.14em;padding:4px 8px;text-transform:uppercase;}
+.artists-cta{margin-top:40px;text-align:center;}
+
+/* ── BOOKING ── */
+.booking-division{background:var(--bg2);}
+.booking-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
+.booking-form-wrap{background:var(--bg3);padding:48px;border:1px solid var(--subtle);}
+.form-group{margin-bottom:20px;}
+.form-group label{display:block;font-family:"DM Mono";font-size:9px;letter-spacing:0.16em;color:var(--muted);text-transform:uppercase;margin-bottom:8px;}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:transparent;border:none;border-bottom:1px solid var(--subtle);padding:10px 0;color:#fff;font-family:"DM Sans";font-size:14px;font-weight:300;outline:none;transition:border-color 0.2s;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--olive);}
+.form-group select{cursor:pointer;-webkit-appearance:none;}
+.form-group textarea{resize:vertical;min-height:100px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.booking-contact-item{display:flex;gap:16px;margin-bottom:20px;align-items:flex-start;}
+.booking-contact-label{font-family:"DM Mono";font-size:9px;letter-spacing:0.14em;color:var(--olive);text-transform:uppercase;min-width:80px;padding-top:2px;}
+.booking-contact-value{font-size:14px;color:var(--muted);}
+
+/* ── GROUP STRIP ── */
+.group-strip{background:#0A0A09;border-top:1px solid var(--subtle);padding:48px 40px;}
+.group-strip-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;}
+.group-strip-label{font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase;}
+
+/* ── FOOTER ── */
+footer{background:var(--bg);border-top:1px solid var(--subtle);padding:60px 40px 32px;}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid var(--subtle);}
+.footer-brand-name{font-family:"Bebas Neue";font-size:28px;letter-spacing:0.08em;color:#fff;margin-bottom:4px;}
+.footer-brand-name span{color:var(--olive);}
+.footer-brand-division{font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--olive);text-transform:uppercase;margin-bottom:16px;}
+.footer-brand-desc{font-size:12px;color:var(--muted);line-height:1.7;max-width:260px;}
+.footer-col h4{font-family:"DM Mono";font-size:9px;letter-spacing:0.2em;color:var(--muted);text-transform:uppercase;margin-bottom:20px;}
+.footer-col ul{list-style:none;}
+.footer-col ul li{margin-bottom:10px;}
+.footer-col ul li a{font-size:13px;color:var(--muted);transition:color 0.2s;}
+.footer-col ul li a:hover{color:#fff;}
+.footer-bottom{padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.footer-legal{font-size:11px;color:#555;}
+.footer-links{display:flex;gap:20px;}
+.footer-links a{font-size:11px;color:#555;transition:color 0.2s;}
+.footer-links a:hover{color:var(--muted);}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.8s cubic-bezier(0.25,0.46,0.45,0.94),transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94);}
+.reveal.visible{opacity:1;transform:none;}
+.reveal-delay-1{transition-delay:0.12s;}
+.reveal-delay-2{transition-delay:0.24s;}
+.reveal-delay-3{transition-delay:0.36s;}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .about-inner,.booking-inner{grid-template-columns:1fr;}
+  .about-visual{aspect-ratio:16/9;}
+  .stats-inner{grid-template-columns:1fr 1fr;}
+  .footer-top{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  #mainNav{padding:16px 20px;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+  .division-hero{padding:0 20px 60px;}
+  .section{padding:80px 20px;}
+  .manifesto{padding:60px 20px;}
+  .stats-inner{grid-template-columns:1fr 1fr;}
+  .services-grid{grid-template-columns:1fr;}
+  .artists-grid{grid-template-columns:1fr 1fr;}
+  .footer-top{grid-template-columns:1fr;}
+  .group-strip{padding:32px 20px;}
+  .hero-scroll{display:none;}
+  .booking-form-wrap{padding:28px 20px;}
+  footer{padding:48px 20px 24px;}
+}
+@media(max-width:480px){
+  .artists-grid{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="/" class="nav-logo">DEEPBLOE<span>.</span><span class="nav-logo-sub">BLOE DEEP</span></a>
+  <div class="nav-links">
+    <a href="/main" class="nav-division-pill pill-main">BLOE MAIN</a>
+    <a href="/deep" class="nav-division-pill pill-deep active">BLOE DEEP</a>
+    <a href="/live" class="nav-division-pill pill-live">BLOE LIVE</a>
+    <a href="/#artists">Artists</a>
+    <a href="/#showcases">Showcases</a>
+    <a href="/#about">About</a>
+    <a href="https://privateaccess.deepbloe.com" target="_blank">Private Access</a>
+    <a href="#booking" class="nav-cta">Book an Artist</a>
+  </div>
+  <button class="hamburger" onclick="openMobileMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu">
+  <div class="mm-top">
+    <span style="font-family:'Bebas Neue';font-size:22px;letter-spacing:0.08em;">DEEPBLOE</span>
+    <span class="mm-close" onclick="closeMobileMenu()">✕ Close</span>
+  </div>
+  <div class="mm-links">
+    <a href="/#artists" onclick="closeMobileMenu()">Artists</a>
+    <a href="/#showcases" onclick="closeMobileMenu()">Showcases</a>
+    <a href="/#about" onclick="closeMobileMenu()">About</a>
+    <a href="https://privateaccess.deepbloe.com" target="_blank">Private Access</a>
+    <a href="#booking" onclick="closeMobileMenu()" style="color:var(--olive);">Book an Artist</a>
+  </div>
+  <div class="mm-division-links">
+    <a href="/main" style="color:#29ABE2;">↗ BLOE MAIN</a>
+    <a href="/deep" style="color:var(--olive);">↗ BLOE DEEP</a>
+    <a href="/live" style="color:#E07050;">↗ BLOE LIVE</a>
+    <a href="/" style="color:var(--muted);">← Deepbloe Group</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="division-hero">
+  <div class="division-hero-bg"></div>
+  <div class="division-hero-texture"></div>
+  <div class="division-eyebrow">Division 02 — Bloe Deep</div>
+  <h1>UNDERGROUND.<br/><em>CREDIBLE.</em><br/>CULTURE.</h1>
+  <p class="division-hero-desc">House, Techno and the electronic underground. A curated division for artists who define the culture — not follow it. Sophisticated representation for sophisticated music.</p>
+  <div class="hero-actions">
+    <a href="#booking" class="btn-primary">Book an Artist</a>
+    <a href="#artists" class="btn-ghost">Our Roster</a>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- STATS -->
+<div class="division-stats">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="150" data-suffix="+">0</div>
+      <div class="stat-label">Shows per year</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-num" data-target="30" data-suffix="+">0</div>
+      <div class="stat-label">Countries reached</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-num" data-target="8" data-suffix="">0</div>
+      <div class="stat-label">Artists represented</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <div class="stat-num" data-target="57" data-suffix="">0</div>
+      <div class="stat-label">1001 Tracklists ranking</div>
+    </div>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<div class="manifesto">
+  <div class="manifesto-inner">
+    <div class="manifesto-quote reveal">"The underground is not a genre. <em>It is a standard.</em>"</div>
+    <p class="manifesto-body reveal reveal-delay-1">BLOE DEEP exists for the music that moves people without compromising its soul. We represent artists with a point of view — DJs and producers who have built their credibility record by record, set by set, city by city. No shortcuts. No compromises. Just the music and the culture it carries.</p>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about-division section" id="about">
+  <div class="about-inner">
+    <div class="reveal">
+      <div class="about-visual">
+        <div class="about-visual-overlay"></div>
+        <div class="about-visual-label">Division 02 — House & Techno</div>
+      </div>
+    </div>
+    <div>
+      <div class="section-label reveal">About BLOE DEEP</div>
+      <h2 class="section-h2 reveal">THE UNDERGROUND <em style="color:var(--olive);font-style:normal;">DIVISION</em></h2>
+      <p class="section-body reveal reveal-delay-1">BLOE DEEP is Deepbloe Group's most focused division — a curated home for House, Techno and underground electronic music. Where BLOE MAIN operates at scale, BLOE DEEP operates with precision: fewer artists, deeper relationships, and a commitment to the culture that sustains electronic music.</p>
+      <p class="section-body reveal reveal-delay-2" style="margin-top:20px;">Our artists play Fabric, Tresor, ADE, Dekmantel, Output and the underground institutions that define the scene. We build careers on credibility, not just bookings. Every engagement is chosen to serve the artist's long-term trajectory.</p>
+      <div class="about-tags reveal reveal-delay-3">
+        <span class="about-tag">House</span>
+        <span class="about-tag">Techno</span>
+        <span class="about-tag">Underground Culture</span>
+        <span class="about-tag">Label Showcases</span>
+        <span class="about-tag">Club Residencies</span>
+        <span class="about-tag">Festival Curation</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-division section" id="services">
+  <div class="section-label reveal">What We Offer</div>
+  <h2 class="section-h2 reveal">DIVISION <em style="color:var(--olive);font-style:normal;">SERVICES</em></h2>
+  <div class="services-grid">
+    <div class="service-item reveal">
+      <div class="service-num">01</div>
+      <div class="service-title">Underground Bookings</div>
+      <div class="service-desc">International bookings for House and Techno artists. Direct relationships with the most respected clubs, promoters and underground institutions worldwide.</div>
+    </div>
+    <div class="service-item reveal reveal-delay-1">
+      <div class="service-num">02</div>
+      <div class="service-title">Artist Development</div>
+      <div class="service-desc">Long-term career building focused on the underground ecosystem. Routing, residency strategy, label alignment and release coordination.</div>
+    </div>
+    <div class="service-item reveal reveal-delay-2">
+      <div class="service-num">03</div>
+      <div class="service-title">Label Showcase Touring</div>
+      <div class="service-desc">International touring support for label showcases and collective events. Coordinating multi-artist logistics across venues and continents.</div>
+    </div>
+    <div class="service-item reveal reveal-delay-3">
+      <div class="service-num">04</div>
+      <div class="service-title">Festival Curation</div>
+      <div class="service-desc">Curated underground stage programming for festivals that want credibility. We supply the acts and the cultural context that makes a stage worth attending.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTISTS -->
+<section class="artists-division section" id="artists">
+  <div class="section-label reveal">The Roster</div>
+  <h2 class="section-h2 reveal">BLOE DEEP <em style="color:var(--olive);font-style:normal;">ARTISTS</em></h2>
+  <div class="artists-grid">
+    <div class="artist-card reveal">
+      <img class="artist-card-img" src="assets/images/artist_dontblink.jpg" alt="Don't Blink" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <div class="artist-card-overlay"></div>
+      <div class="artist-card-info">
+        <div class="artist-name">DON'T BLINK</div>
+        <div class="artist-genre">Techno / Industrial</div>
+      </div>
+      <div class="artist-badge">1001TL #57</div>
+    </div>
+    <div class="artist-card reveal reveal-delay-1">
+      <img class="artist-card-img" src="assets/images/artist_goldfish.jpg" alt="Goldfish" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <div class="artist-card-overlay"></div>
+      <div class="artist-card-info">
+        <div class="artist-name">GOLDFISH</div>
+        <div class="artist-genre">Electronic / Live Act</div>
+      </div>
+    </div>
+    <div class="artist-card reveal reveal-delay-2">
+      <img class="artist-card-img" src="assets/images/artist_ave.jpg" alt="AVE" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <div class="artist-card-overlay"></div>
+      <div class="artist-card-info">
+        <div class="artist-name">AVE</div>
+        <div class="artist-genre">Electronic / Progressive</div>
+      </div>
+    </div>
+    <div class="artist-card reveal">
+      <img class="artist-card-img" src="assets/images/artist_giu.jpg" alt="GIU" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <div class="artist-card-overlay"></div>
+      <div class="artist-card-info">
+        <div class="artist-name">GIU</div>
+        <div class="artist-genre">Dance / Electronic</div>
+      </div>
+    </div>
+    <div class="artist-card reveal reveal-delay-1">
+      <img class="artist-card-img" src="assets/images/artist_etta.jpg" alt="ETTA" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <div class="artist-card-overlay"></div>
+      <div class="artist-card-info">
+        <div class="artist-name">ETTA</div>
+        <div class="artist-genre">Deep House / Melodic</div>
+      </div>
+    </div>
+    <div class="artist-card reveal reveal-delay-2">
+      <img class="artist-card-img" src="assets/images/artist_waterman.jpg" alt="WATERMÄT" onerror="this.style.background='#1A1A18';this.style.height='100%'"/>
+      <div class="artist-card-overlay"></div>
+      <div class="artist-card-info">
+        <div class="artist-name">WATERMÄT</div>
+        <div class="artist-genre">House / Electronic</div>
+      </div>
+    </div>
+  </div>
+  <div class="artists-cta reveal">
+    <a href="/#artists" class="btn-ghost">View Full Roster →</a>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking-division section" id="booking">
+  <div class="booking-inner">
+    <div>
+      <div class="section-label reveal">Make an Enquiry</div>
+      <h2 class="section-h2 reveal">BOOK A<br/><em style="color:var(--olive);font-style:normal;">BLOE DEEP</em><br/>ARTIST</h2>
+      <p class="section-body reveal reveal-delay-1">Looking to bring a credible underground act to your club, festival or label showcase? We carefully select the events our artists play. Tell us about your platform and we'll find the right match.</p>
+      <div style="margin-top:40px;" class="reveal reveal-delay-2">
+        <div class="booking-contact-item">
+          <div class="booking-contact-label">Email</div>
+          <div class="booking-contact-value">booking@deepbloe.com</div>
+        </div>
+        <div class="booking-contact-item">
+          <div class="booking-contact-label">Response</div>
+          <div class="booking-contact-value">Within 48 hours</div>
+        </div>
+        <div class="booking-contact-item">
+          <div class="booking-contact-label">Division</div>
+          <div class="booking-contact-value" style="color:var(--olive);">BLOE DEEP — House & Techno</div>
+        </div>
+      </div>
+    </div>
+    <div class="booking-form-wrap reveal">
+      <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
+        <input type="hidden" name="access_key" value="cb3fcb04-20e3-423c-8ee7-d6019ab20c29"/>
+        <input type="hidden" name="division" value="BLOE DEEP"/>
+        <div class="form-group">
+          <label>Artist / Act *</label>
+          <select name="artist" required>
+            <option value="">Select an artist</option>
+            <option>DON'T BLINK (1001TL #57)</option>
+            <option>GOLDFISH</option>
+            <option>AVE</option>
+            <option>GIU</option>
+            <option>ETTA</option>
+            <option>WATERMÄT</option>
+            <option>Open to suggestion</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name *</label>
+            <input type="text" name="name" required placeholder="Full name"/>
+          </div>
+          <div class="form-group">
+            <label>Company</label>
+            <input type="text" name="company" placeholder="Club / Promoter / Festival"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" name="email" required placeholder="your@email.com"/>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Event Date</label>
+            <input type="date" name="event_date"/>
+          </div>
+          <div class="form-group">
+            <label>Country</label>
+            <input type="text" name="country" placeholder="Country of event"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Venue / Platform</label>
+          <input type="text" name="venue" placeholder="Club, festival, label showcase..."/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea name="message" placeholder="Tell us about your event, expected audience, the vibe you're programming for..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Send Enquiry →</button>
+        <p id="booking-msg" style="display:none;margin-top:12px;font-family:'DM Mono';font-size:10px;letter-spacing:0.14em;color:var(--olive);"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- GROUP STRIP -->
+<div class="group-strip">
+  <div class="group-strip-inner">
+    <div>
+      <div class="group-strip-label" style="margin-bottom:6px;">Part of</div>
+      <div style="font-family:'Bebas Neue';font-size:22px;color:#fff;letter-spacing:0.08em;">DEEPBLOE GROUP</div>
+    </div>
+    <div style="display:flex;gap:12px;">
+      <a href="/main" class="nav-division-pill pill-main">BLOE MAIN</a>
+      <a href="/deep" class="nav-division-pill pill-deep">BLOE DEEP</a>
+      <a href="/live" class="nav-division-pill pill-live">BLOE LIVE</a>
+    </div>
+    <a href="/" class="btn-ghost" style="font-size:10px;padding:10px 20px;">Back to Group →</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">DEEPBLOE<span>.</span></div>
+      <div class="footer-brand-division">BLOE DEEP — Division 02</div>
+      <p class="footer-brand-desc">House, Techno & Underground Culture. Credible representation for artists who define the electronic underground.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Divisions</h4>
+      <ul>
+        <li><a href="/main">BLOE MAIN</a></li>
+        <li><a href="/deep" style="color:var(--olive);">BLOE DEEP</a></li>
+        <li><a href="/live">BLOE LIVE</a></li>
+        <li><a href="/">Deepbloe Group</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="#artists">Artists</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#booking">Bookings</a></li>
+        <li><a href="/#showcases">Showcases</a></li>
+        <li><a href="https://privateaccess.deepbloe.com" target="_blank">Private Access</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:booking@deepbloe.com">booking@deepbloe.com</a></li>
+        <li><a href="mailto:info@deepbloe.com">info@deepbloe.com</a></li>
+        <li style="margin-top:12px;font-size:12px;color:#555;">Ambachtshof 88<br/>2632 BB Nootdorp<br/>Netherlands</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-legal">© 2024 Deepbloe Agency B.V. · KvK 86099477 · VAT NL863860734B01</div>
+    <div class="footer-links">
+      <a href="/#privacy">Privacy</a>
+      <a href="/#terms">Terms</a>
+      <a href="https://www.instagram.com/deepbloe/" target="_blank">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',function(){
+  document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>60);
+});
+function openMobileMenu(){document.getElementById('mobileMenu').classList.add('open');document.body.style.overflow='hidden';}
+function closeMobileMenu(){document.getElementById('mobileMenu').classList.remove('open');document.body.style.overflow='';}
+var revealEls=document.querySelectorAll('.reveal');
+var revealObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});
+},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+revealEls.forEach(function(el){revealObs.observe(el);});
+function animateCounter(el){
+  var target=parseInt(el.getAttribute('data-target'),10);
+  var suffix=el.getAttribute('data-suffix')||'';
+  var duration=1600;
+  var start=performance.now();
+  function step(now){
+    var progress=Math.min((now-start)/duration,1);
+    var ease=1-Math.pow(1-progress,3);
+    el.textContent=Math.floor(ease*target)+suffix;
+    if(progress<1)requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+var statObs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){if(e.isIntersecting){animateCounter(e.target);statObs.unobserve(e.target);}});
+},{threshold:0.5});
+document.querySelectorAll('[data-target]').forEach(function(el){statObs.observe(el);});
+function handleBookingSubmit(e){
+  e.preventDefault();
+  var form=e.target;
+  var msg=document.getElementById('booking-msg');
+  fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(form)})
+    .then(function(r){return r.json();})
+    .then(function(res){
+      msg.style.display='block';
+      if(res.success){msg.style.color='var(--olive)';msg.textContent='Enquiry sent — we\'ll be in touch within 48 hours.';form.reset();}
+      else{msg.style.color='#E07050';msg.textContent='Something went wrong. Please email booking@deepbloe.com directly.';}
+    })
+    .catch(function(){msg.style.display='block';msg.style.color='#E07050';msg.textContent='Something went wrong. Please email booking@deepbloe.com directly.';});
+}
+</script>
+</body>
+</html>
